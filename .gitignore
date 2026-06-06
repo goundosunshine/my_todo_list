@@ -1,0 +1,8 @@
+/target
+data/
+# Ignorer un fichier Rust spécifique
+old_main.rs
+
+# Ignorer tous les fichiers .txr
+*.twr
+*.txt
